@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "valuamba-claude-e2e-playwright",
+  "owner": {
+    "name": "Valuamba"
+  },
+  "metadata": {
+    "description": "E2E testing architecture guideline plugin for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "e2e-playwright",
+      "source": "./",
+      "description": "E2E testing architecture guideline for Playwright. Domain-based structure with page objects, API clients, factories, fixtures, auth setup, and test data isolation."
+    }
+  ]
+}

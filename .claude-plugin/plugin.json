@@ -1,0 +1,23 @@
+{
+  "name": "e2e-playwright",
+  "version": "1.0.0",
+  "description": "E2E testing architecture guideline for Playwright. Domain-based structure with page objects, API clients, factories, fixtures, auth setup, and test data isolation.",
+  "author": {
+    "name": "Valuamba",
+    "url": "https://github.com/Valuamba"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/Valuamba/claude-e2e-playwright",
+  "repository": "https://github.com/Valuamba/claude-e2e-playwright",
+  "keywords": [
+    "e2e",
+    "playwright",
+    "testing",
+    "page-objects",
+    "fixtures",
+    "api-clients",
+    "factories",
+    "test-data",
+    "typescript"
+  ]
+}
